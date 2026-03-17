@@ -12,4 +12,5 @@ keywords = ["consistent-hash", "hashing", "load-balancing", "distributed", "jump
 categories = ["algorithms", "data-structures", "network-programming"]
 
 [dependencies]
+metrohash = "1"
 rand = "^0.9"
